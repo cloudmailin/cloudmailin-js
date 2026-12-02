@@ -12,10 +12,4 @@ export default tseslint.config(
       globals: { ...globals.browser, ...globals.es2021 },
     },
   },
-  {
-    rules: {
-      // new in eslint 10 recommended; not enforced before
-      'preserve-caught-error': 'off',
-    },
-  },
 );
