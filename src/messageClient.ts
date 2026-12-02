@@ -36,6 +36,9 @@ function parseSMTPUrl(smtpUrl: string): ParsedSMTPUrl {
 
     return { username, apiKey };
   } catch (error) {
+    // The URL parse error carries the raw SMTP URL, including the API key, so it
+    // is deliberately not attached as `cause`. Only its message is reused.
+    // eslint-disable-next-line preserve-caught-error
     throw new Error(`Failed to parse CLOUDMAILIN_SMTP_URL: ${error instanceof Error ? error.message : 'Unknown error'}`);
   }
 }
