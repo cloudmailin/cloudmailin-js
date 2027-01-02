@@ -3,7 +3,6 @@ import * as errors from "./models/errors";
 import axios, { AxiosError, AxiosRequestConfig } from "axios";
 
 // Allow us to easily fetch the current version from the package without hacks
-// eslint-disable-next-line @typescript-eslint/no-require-imports
 const { version } = require("../package.json");
 
 export interface MessageClientOptions {

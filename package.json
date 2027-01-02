@@ -6,7 +6,6 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "build": "rm -rf ./dist && tsc",
-    "lint": "eslint ./src",
     "test": "jest",
     "prepare": "rm -rf ./dist && tsc",
     "docs": "rm -rf ./docs && typedoc ./src"
@@ -43,9 +42,6 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^22.19.13",
-    "@typescript-eslint/eslint-plugin": "^8.69.0",
-    "@typescript-eslint/parser": "^8.69.0",
-    "eslint": "^8.57.0",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.11",
     "typedoc": "^0.28.20",
