@@ -55,6 +55,6 @@
     "minimatch": "^11.0.1",
     "follow-redirects": "^1.16.2",
     "js-yaml": "^4.1.1",
-    "glob": "^14.0.6"
+    "glob": "^15.0.14"
   }
 }
